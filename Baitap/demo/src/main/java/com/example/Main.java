@@ -2,6 +2,7 @@ package com.example;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world!");
+        SinhVien sinhVien = new SinhVien(501250442, "Ho Van Phat");
+        sinhVien.hienThi();
     }
 }
